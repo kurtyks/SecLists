@@ -87,6 +87,7 @@
 .well-known/repute-template
 .well-known/resourcesync
 .well-known/security.txt
+.well-known/ssf-configuration
 .well-known/humans.txt
 .well-known/stun-key
 .well-known/thread
@@ -300,6 +301,8 @@ Office
 P
 PDF
 PHP
+Pipfile
+Pipfile.lock
 PMA
 Pages
 People
@@ -3445,6 +3448,7 @@ rcs
 rct
 rd
 rdf
+rdweb
 read
 reader
 readfile
@@ -4742,3 +4746,7 @@ zt
 ~www
 dns-query?dns=q80BAAABAAAAAAAAA3d3dwdleGFtcGxlA2NvbQAAAQAB
 dns-query?name=google.com&type=A
+sse
+mcp
+mcp/transport
+mcp/message
